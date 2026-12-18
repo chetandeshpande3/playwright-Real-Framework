@@ -17,7 +17,7 @@ test.describe('dashboard page validations', () => {
 
         await page.goto(BASE_URL);
         await lp1.login(USERNAME, PASSWORD);
-        await expect(page).toHaveURL("https://www.saucedemo.com/inventory.html")
+        await expect(page).toHaveURL("https://www.saucedemo.com/inventory.html/Engineer W")
 
 
     })
