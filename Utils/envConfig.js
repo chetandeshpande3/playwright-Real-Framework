@@ -6,7 +6,7 @@ const ENV_URL =
     qa: "https://www.saucedemo.com/",
     stage: "https://www.saucedemo.com/",
     prod: "https://www.saucedemo.com/"
-
+ 
 };
 
 
