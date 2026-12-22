@@ -129,6 +129,22 @@ class DashboardPage {
 
 
     }
+
+    async addSpecificProductsToCart(products) {
+
+        const addProducts = await this.productNames();
+        let count = await addProducts.count();
+
+
+        for (let i = 0; i <= count; i++) {
+            let names = await addProducts.nth(i).textContent();
+            if (names && productNames.includes(names.trim())) {
+                await this.AddToCartButtons.nth(i).click();
+                await this.page.waitForTimeout(4000);
+
+            }
+        }
+    }
 }
 
 module.exports = { DashboardPage }
